@@ -1,0 +1,11 @@
+#username, #password, #email{
+    background-color: lightblue;
+    border-style: double;
+    border-radius: 23px ;
+    
+}
+#Male{
+    background-color: yellow;
+    border-style: double;
+    border-radius: 23px ;   
+}
